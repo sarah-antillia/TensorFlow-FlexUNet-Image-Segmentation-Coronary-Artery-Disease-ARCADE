@@ -113,8 +113,7 @@ As shown above, the number of images of train and valid datasets is large enough
 The folder structure of 
 <a href="https://zenodo.org/records/7981245"> ARCADE: Automatic Region-based Coronary Artery Disease diagnostics using x-ray angiography imagEs Dataset Phase 1
 </a>
- is the following
- dataset is the following.<br>
+ is the following.<br>
 <pre>
 ./stenosis_dataset
 ├─sten_train
